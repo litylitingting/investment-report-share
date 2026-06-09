@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>投资行动手册｜腾讯与泡泡玛特</title>
+  <title>投资报告｜腾讯与泡泡玛特的价值投资比较</title>
   <style>
     :root {
       --bg: #f5f7fb;
-      --card: rgba(255,255,255,0.9);
+      --card: rgba(255,255,255,0.92);
       --text: #1f2937;
       --muted: #6b7280;
       --line: #e5e7eb;
@@ -15,6 +15,7 @@
       --accent-soft: rgba(37,99,235,0.1);
       --good: #047857;
       --warn: #b45309;
+      --danger: #b91c1c;
       --shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
     }
     * { box-sizing: border-box; }
@@ -26,10 +27,10 @@
         radial-gradient(circle at top left, rgba(37,99,235,0.12), transparent 28%),
         radial-gradient(circle at top right, rgba(14,165,233,0.12), transparent 24%),
         var(--bg);
-      line-height: 1.7;
+      line-height: 1.75;
     }
     .wrap {
-      max-width: 980px;
+      max-width: 1080px;
       margin: 0 auto;
       padding: 48px 24px 72px;
     }
@@ -37,7 +38,7 @@
       background: linear-gradient(135deg, #0f172a, #1d4ed8 70%, #38bdf8);
       color: #fff;
       border-radius: 28px;
-      padding: 40px;
+      padding: 42px;
       box-shadow: var(--shadow);
       margin-bottom: 24px;
     }
@@ -51,14 +52,14 @@
     }
     h1 {
       margin: 16px 0 10px;
-      font-size: 40px;
+      font-size: 38px;
       line-height: 1.15;
     }
     .subtitle {
       margin: 0;
       font-size: 18px;
-      color: rgba(255,255,255,0.86);
-      max-width: 720px;
+      color: rgba(255,255,255,0.88);
+      max-width: 780px;
     }
     .grid {
       display: grid;
@@ -75,20 +76,18 @@
       padding: 28px;
       box-shadow: var(--shadow);
     }
-    .card.half { grid-column: span 6; }
+    .half { grid-column: span 6; }
+    .third { grid-column: span 4; }
     .card h2 {
       margin: 0 0 14px;
       font-size: 24px;
     }
     .card h3 {
-      margin: 22px 0 10px;
+      margin: 18px 0 10px;
       font-size: 18px;
     }
     p { margin: 0 0 12px; }
-    ul {
-      margin: 0;
-      padding-left: 20px;
-    }
+    ul { margin: 0; padding-left: 20px; }
     li { margin: 8px 0; }
     .tag {
       display: inline-block;
@@ -112,6 +111,7 @@
       border-radius: 18px;
       background: #fff;
       border: 1px solid var(--line);
+      color: #111827;
     }
     .kpi-box strong {
       display: block;
@@ -121,10 +121,17 @@
     .muted { color: var(--muted); }
     .good { color: var(--good); }
     .warn { color: var(--warn); }
+    .danger { color: var(--danger); }
     .divider {
       height: 1px;
       background: var(--line);
       margin: 18px 0;
+    }
+    .quote {
+      border-left: 4px solid var(--accent);
+      padding-left: 14px;
+      color: #334155;
+      margin: 14px 0;
     }
     .footer {
       margin-top: 24px;
@@ -132,9 +139,9 @@
       font-size: 14px;
       text-align: center;
     }
-    @media (max-width: 860px) {
-      .card.half { grid-column: span 12; }
-      h1 { font-size: 32px; }
+    @media (max-width: 900px) {
+      .half, .third { grid-column: span 12; }
+      h1 { font-size: 30px; }
       .hero { padding: 28px; }
     }
     @media print {
@@ -145,116 +152,143 @@
         border: 1px solid #d1d5db;
       }
       .hero { background: #1d4ed8 !important; }
-      a { color: inherit; text-decoration: none; }
     }
   </style>
 </head>
 <body>
   <main class="wrap">
     <section class="hero">
-      <span class="eyebrow">可对外分享 · 投资框架摘要</span>
-      <h1>投资行动手册</h1>
-      <p class="subtitle">围绕腾讯与泡泡玛特的组合配置、加减仓原则与复盘纪律，形成一份可执行、可复用、适合长期跟踪的个人投资框架。</p>
+      <span class="eyebrow">可对外分享 · 价值投资视角</span>
+      <h1>腾讯与泡泡玛特：一份更完整的价值投资报告</h1>
+      <p class="subtitle">这份版本补入了关键缺失部分：如果站在价值投资大佬的视角，为什么可能投资泡泡玛特，又为什么可能明确放弃它；并据此重新校准与腾讯的配置关系。</p>
       <div class="kpi">
         <div class="kpi-box">
-          <strong>60 / 40</strong>
-          <span>默认配置：腾讯 / 泡泡玛特</span>
+          <strong>先看生意</strong>
+          <span>判断是不是好公司，而不先猜股价</span>
         </div>
         <div class="kpi-box">
-          <strong>季度复盘</strong>
-          <span>每季度看经营，大涨大跌再看估值</span>
+          <strong>再看估值</strong>
+          <span>好生意也可能买贵，差生意也可能太难懂</span>
         </div>
         <div class="kpi-box">
-          <strong>先生意</strong>
-          <span>先判断质量，再判断价格，最后定仓位</span>
+          <strong>最后定仓位</strong>
+          <span>确定性决定上限，弹性决定加分项</span>
         </div>
       </div>
     </section>
 
     <section class="grid">
+      <article class="card">
+        <h2>一、报告核心结论</h2>
+        <p class="quote">如果按传统价值投资框架，腾讯更容易成为“高仓位、长期持有”的标的；泡泡玛特能否进入组合，不取决于它是否热门，而取决于它是否已经被证明是一个可持续的消费品牌生意，而不仅仅是阶段性潮玩现象。</p>
+        <ul>
+          <li>腾讯的投资逻辑更接近“高质量、强现金流、护城河深、可长期复利”的经典价值标的。</li>
+          <li>泡泡玛特的投资逻辑更接近“正在被验证的消费品牌”，它有潜力，但争议也更大。</li>
+          <li>真正的分歧不在于泡泡玛特涨不涨，而在于它是否已经跨过“可预测、可复制、可持续”这三道门槛。</li>
+        </ul>
+      </article>
+
       <article class="card half">
-        <h2>组合定位</h2>
-        <p><span class="tag">主仓</span><span class="tag">确定性</span><span class="tag">长期持有</span></p>
-        <p>腾讯更适合承载组合中的核心仓位，主要负责稳定性、现金流质量与长期复利。</p>
+        <h2>二、为什么价值投资者可能会买泡泡玛特</h2>
+        <p><span class="tag">品牌力</span><span class="tag">消费复购</span><span class="tag">平台化潜力</span></p>
+        <ul>
+          <li><strong>它可能不是玩具公司，而是品牌公司。</strong> 如果泡泡玛特的核心价值来自品牌心智、IP 运营和用户复购，那么它的本质更接近优秀消费品平台，而不是一次性卖货。</li>
+          <li><strong>它具备情绪消费的定价权。</strong> 价值投资者愿意为稀缺的定价权付费。如果用户购买的不只是功能，而是情感认同、收藏欲与社交表达，公司可能拥有高毛利与较强的价格韧性。</li>
+          <li><strong>它有机会从单 IP 走向 IP 矩阵。</strong> 一旦公司证明自己不是只押中一次爆款，而是能反复孵化与放大新角色，商业模式就会从偶然成功转向系统能力。</li>
+          <li><strong>海外扩张一旦成立，估值逻辑会被重写。</strong> 如果中国原创潮玩品牌可以跨文化输出，那么泡泡玛特就不仅是本地零售公司，而是全球化新消费品牌。</li>
+          <li><strong>轻资产与现金创造能力可能改善。</strong> 如果公司经营效率稳定提升，库存、门店、渠道与新品周转都可控，那么它会越来越像一门可复利的好生意。</li>
+        </ul>
+      </article>
+
+      <article class="card half">
+        <h2>三、为什么很多价值投资大佬可能不会买</h2>
+        <p><span class="tag">可预测性不足</span><span class="tag">护城河争议</span><span class="tag">安全边际要求更高</span></p>
+        <ul>
+          <li><strong>它太依赖偏好变化。</strong> 传统价值投资更偏爱需求稳定、变化缓慢的行业，而潮玩和流行文化天然受到消费者审美切换影响。</li>
+          <li><strong>护城河是否牢固仍有争议。</strong> 品牌热度、IP 生命周期、潮流文化迁移速度都可能侵蚀长期可持续性。</li>
+          <li><strong>业绩的可预测性不如腾讯。</strong> 腾讯的现金流和生态更容易被长期建模；泡泡玛特未来 5 到 10 年的增长路径更依赖管理层持续创造内容与运营热点。</li>
+          <li><strong>容易在高预期时被买贵。</strong> 市场往往愿意给高成长消费品牌高估值，但价值投资大佬最警惕的恰恰是“好公司 + 太贵”。</li>
+          <li><strong>很多大佬有能力圈边界。</strong> 他们未必否定公司优秀，而是认为自己对潮流消费、IP 生命周期和年轻人文化理解不够深，因此选择放弃。</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>四、真正的分歧点：泡泡玛特到底是“现象”还是“资产”</h2>
+        <div class="grid" style="margin-top: 0;">
+          <div class="card third" style="box-shadow:none;">
+            <h3>如果它只是现象</h3>
+            <ul>
+              <li>收入高度依赖爆款。</li>
+              <li>用户购买动机主要来自短期热度。</li>
+              <li>海外扩张难以复制。</li>
+              <li>估值应被明显压低。</li>
+            </ul>
+          </div>
+          <div class="card third" style="box-shadow:none;">
+            <h3>如果它已经是资产</h3>
+            <ul>
+              <li>品牌心智稳定沉淀。</li>
+              <li>复购和会员体系持续强化。</li>
+              <li>多 IP 运营成为能力而非运气。</li>
+              <li>海外扩张验证平台化潜力。</li>
+            </ul>
+          </div>
+          <div class="card third" style="box-shadow:none;">
+            <h3>投资含义</h3>
+            <ul>
+              <li>现象型公司只能交易，不宜重仓长期持有。</li>
+              <li>资产型公司可以进入价值投资框架。</li>
+              <li>关键是用经营数据来验证，而不是靠叙事。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>五、放在腾讯旁边，为什么它仍然只能是“次核心”</h2>
+        <ul>
+          <li>腾讯的护城河、现金流、生态位置、业务多元化和资本配置能力，整体确定性明显更强。</li>
+          <li>泡泡玛特的上行弹性更大，但对未来经营假设的要求也更高。</li>
+          <li>价值投资讲究“重仓你看得最清楚的东西”，在这条标准下，腾讯天然更容易占据组合主仓。</li>
+          <li>除非投资者对潮玩品牌、消费心理、IP 运营和海外扩张有非常深的理解，否则泡泡玛特更适合做经验证后的成长增强仓，而不是绝对核心仓。</li>
+        </ul>
+      </article>
+
+      <article class="card half">
+        <h2>六、价值投资者应如何判断是否可以投泡泡玛特</h2>
+        <ul>
+          <li>公司能否持续推出新 IP，而不只是吃老 IP 红利。</li>
+          <li>复购率与会员活跃度是否持续稳定。</li>
+          <li>海外收入和门店模型是否具备复制性。</li>
+          <li>库存、折扣、渠道质量是否健康。</li>
+          <li>利润率提升是否来自经营效率，而非短期热度。</li>
+          <li>估值是否给足安全边际。</li>
+        </ul>
+      </article>
+
+      <article class="card half">
+        <h2>七、组合建议</h2>
+        <ul>
+          <li><strong>保守型：</strong><span class="good">腾讯 75% / 泡泡玛特 25%</span></li>
+          <li><strong>平衡型：</strong><span class="good">腾讯 65% / 泡泡玛特 35%</span></li>
+          <li><strong>进取型：</strong><span class="warn">腾讯 50% / 泡泡玛特 50%</span></li>
+        </ul>
         <div class="divider"></div>
-        <p><span class="tag">副仓</span><span class="tag">弹性</span><span class="tag">成长驱动</span></p>
-        <p>泡泡玛特更适合承担收益弹性，前提是 IP 扩张、复购与海外验证持续成立。</p>
-      </article>
-
-      <article class="card half">
-        <h2>默认执行框架</h2>
-        <ul>
-          <li><strong>默认比例：</strong>腾讯 60%，泡泡玛特 40%。</li>
-          <li><strong>新增资金：</strong>优先分配给更便宜、确定性更高、预期差更大的一方。</li>
-          <li><strong>决策顺序：</strong>先看生意，再看估值，最后决定仓位。</li>
-          <li><strong>禁止项：</strong>不因涨得快追高，不因跌得多抄底。</li>
-        </ul>
+        <p>与上一版相比，这一版更明确地体现了价值投资框架下的偏好：腾讯仍然是主仓，泡泡玛特只有在“品牌资产化”被持续验证时，才值得逐步提高权重。</p>
       </article>
 
       <article class="card">
-        <h2>腾讯加仓判断清单</h2>
+        <h2>八、最终结论</h2>
+        <p class="quote">价值投资大佬不一定会否定泡泡玛特，但他们大概率会比市场更慢下结论、要求更高的确定性、以及更厚的安全边际。</p>
         <ul>
-          <li>微信生态、支付、内容、广告等核心护城河是否仍稳固。</li>
-          <li>利润增长是否主要来自真实经营改善，而非一次性因素。</li>
-          <li>现金流是否持续强劲，变现效率是否保持领先。</li>
-          <li>回购、分红、投资决策是否仍体现资本配置纪律。</li>
-          <li>广告、视频号、游戏、企业服务、AI 等新增长点是否持续推进。</li>
-          <li>当前市场价格是否低于对其内在价值的保守估算。</li>
-        </ul>
-        <p class="muted">结论：若大多数关键问题持续为正，腾讯通常仍适合作为主仓继续持有或加仓。</p>
-      </article>
-
-      <article class="card">
-        <h2>泡泡玛特加仓判断清单</h2>
-        <ul>
-          <li>增长是否来自多个 IP 共同贡献，而非过度依赖单一爆款。</li>
-          <li>老用户复购是否稳定，品牌忠诚度是否沉淀到平台本身。</li>
-          <li>海外门店与渠道扩张是否已经证明具备复制能力。</li>
-          <li>利润提升是否健康，而不是依赖阶段性高毛利或开店冲量。</li>
-          <li>公司是否持续证明具备制造新 IP 的能力。</li>
-          <li>当前估值是否保留足够安全边际，而不是由情绪透支。</li>
-        </ul>
-        <p class="muted">结论：只有在基本面继续验证、估值未过热的前提下，泡泡玛特才适合追加仓位。</p>
-      </article>
-
-      <article class="card half">
-        <h2>减仓信号</h2>
-        <h3>腾讯</h3>
-        <ul>
-          <li>核心生态与护城河出现实质削弱。</li>
-          <li>长期增长逻辑被破坏，未来回报率显著下降。</li>
-          <li>估值明显透支，市场已充分甚至过度乐观。</li>
-        </ul>
-        <h3>泡泡玛特</h3>
-        <ul>
-          <li>爆款依赖加重，多 IP 策略失效。</li>
-          <li>海外复制弱于预期，消费热度退潮后品牌韧性不足。</li>
-          <li>增长放缓但估值依旧处于高位。</li>
-        </ul>
-      </article>
-
-      <article class="card half">
-        <h2>仓位纪律</h2>
-        <ul>
-          <li><strong>保守型：</strong><span class="good">腾讯 70% / 泡泡玛特 30%</span></li>
-          <li><strong>平衡型：</strong><span class="good">腾讯 60% / 泡泡玛特 40%</span></li>
-          <li><strong>进取型：</strong><span class="warn">腾讯 45% / 泡泡玛特 55%</span></li>
-        </ul>
-        <div class="divider"></div>
-        <p>默认采用平衡型。除非对泡泡玛特拥有显著高于市场平均的认知优势，否则不建议其长期仓位高于腾讯。</p>
-      </article>
-
-      <article class="card">
-        <h2>最终原则</h2>
-        <ul>
-          <li>腾讯负责组合的确定性，泡泡玛特提供收益弹性。</li>
-          <li>真正决定长期收益的，不是短期择时，而是高质量公司、合理价格与稳定仓位纪律的长期组合。</li>
-          <li>每季度至少复盘一次；大涨大跌后，优先重估价格与预期差，而不是跟随情绪交易。</li>
+          <li>若你把泡泡玛特看成潮流现象，它不适合价值投资重仓。</li>
+          <li>若你把泡泡玛特看成新一代全球消费品牌，而且经营数据不断证明这一点，它就有资格进入价值投资者的关注名单。</li>
+          <li>但在目前的比较中，腾讯仍更符合经典价值投资的核心持仓标准。</li>
         </ul>
       </article>
     </section>
 
-    <p class="footer">本页为分享版摘要，适合浏览器打开、打印或导出为 PDF。</p>
+    <p class="footer">本页为分享版完整报告，适合浏览器打开、打印或导出为 PDF。</p>
   </main>
 </body>
 </html>
